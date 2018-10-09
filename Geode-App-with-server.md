@@ -15,6 +15,8 @@ gfsh> create region --name=hello --type=REPLICATE
 - [ ] Task 3: 
 
 - run the client app in the branch. :/>gradle clean build run
+- finally shutdown the server:
+gfsh> shutdown --include-locators=true
 
 
 
