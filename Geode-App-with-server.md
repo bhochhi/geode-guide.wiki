@@ -1,5 +1,5 @@
 - Checkout  [branch](https://github.com/bhochhi/geode-guide/tree/geode-app-with-server) for demo details
-- similar example at app without server, but just ClientRegionShortcut.PROXY makes key/value to be stored on server. 
+- This app is similar example to the one without server, but just ClientRegionShortcut.PROXY makes key/value to be stored on server. 
 - start Goode:
 ```sh
 $ brew update && brew install apache-geode 
@@ -9,7 +9,12 @@ gfsh> start  server
 gfsh> start pulse
 gfsh> create region --name=hello --type=REPLICATE
 ```
+
+- [ ] Task 1: create region and put some values to server . 
+- [ ] Task 2: Query the region in server and print the values . 
+- [ ] Task 3: 
+
 - run the client app in the branch. :/>gradle clean build run
-- 
+
 
 
