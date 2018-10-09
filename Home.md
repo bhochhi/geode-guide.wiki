@@ -6,12 +6,15 @@ Apache Geode is a distributed in memory data management caching solution which p
 - A node can be cache or locator server.
 - Each cache node carries one or more regions. 
 - Each region is collection of key/value pair. A region is analogous to table in RDMS.
-- Each locator node provides clients with both discovery and server load balancing services.
+- A replicated region stores identical copies of the data on each cache member of a cluster. 
+- A partitioned region spreads the data among cache members. 
 - Clients are configured with locator information, and the locators maintain a dynamic list of member servers. The locators provide clients with connection information to a server.
-- It uses dynamic replication and data partitioning techniques to implement high availability, improved performance, scalability, and fault tolerance. 
-- It Pools memory, CPU, network resources and optionally local disk across multiple processes to manage application objects and behavior.
+- After the system is configured, client applications can access the distributed data in regions without knowledge of the underlying system architecture.
+- You can define listeners to create notifications about when data has changed, and you can define expiration criteria to delete obsolete data in a region. This means, Geode provides **reliable asynchronous event notifications and guaranteed message delivery**. 
+- Each locator node provides clients with both discovery and server load balancing services.  You configure clients with a list of locator services and the locators maintain a dynamic list of member servers.
+- Geode Pools memory, CPU, network resources and optionally local disk across multiple processes to manage application objects and behavior.
 - **CAP Theorem**: Geode guaranties **P**artition tolerant and tunable **C**onsistency and **A**vailability. 
-- Along with caching solution, Geode also provides as
+
 
 
 References:
