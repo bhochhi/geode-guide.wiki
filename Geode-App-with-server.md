@@ -1,6 +1,6 @@
 - Checkout  [branch](https://github.com/bhochhi/geode-guide/tree/geode-app-with-server) for demo details
 - This app is similar example to the one without server, but just ClientRegionShortcut.PROXY makes key/value to be stored on server. 
-- start Goode:
+- start Geode:
 ```sh
 $ brew update && brew install apache-geode 
 $ gfsh 
