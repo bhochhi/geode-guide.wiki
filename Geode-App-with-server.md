@@ -18,3 +18,5 @@ gfsh> create region --name=hello --type=REPLICATE
 
 
 
+https://geode.apache.org/docs/guide/15/getting_started/15_minute_quickstart_gfsh.html
+
