@@ -10,9 +10,9 @@ gfsh> start pulse
 gfsh> create region --name=hello --type=REPLICATE
 ```
 
-- [ ] Task 1: create region and put some values to server . 
-- [ ] Task 2: Query the region in server and print the values . 
-- [ ] Task 3: 
+- [X] Task 1: create region and put some values to server . 
+- [X] Task 2: Query the region in server and print the values . 
+- [ ] Task 3: Query the region by key (conditional)
 
 - run the client app in the branch. :/>gradle clean build run
 - finally shutdown the server:
