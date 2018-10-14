@@ -1,0 +1,2 @@
+- is used primarily for hosting long-lived data regions and for running standard Geode processes such as the server in a client/server configuration
+- You can start and stop servers using gfsh
