@@ -11,3 +11,7 @@
 - This enables Geode clients in applications to access an abstraction for the “location” of where the Geode nodes are on the network and their exact topology implementation.
 
 
+## Multi-site (WAN) Configuration
+
+
+
